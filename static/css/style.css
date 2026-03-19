@@ -1,0 +1,69 @@
+body{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
+    backgroundcolor: #0f172a;
+    color: white;
+    }
+
+  h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #0ea5e9;
+    line-height: 2;
+    }
+
+  h2{
+    font-size: 2.5rem;
+    font-weight: 500;
+    color:aqua;
+    line-height:2.0;
+  }
+  
+  h3{
+    font-size: 1.7rem;
+    font-weight: 400;
+    color: #f6f8fc;
+    line-height: 1.8;
+  }
+
+  li{
+    font-size: 1.5;
+    font-weight: 350;
+    color: black;
+  }
+
+  p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    font-weight: 300;
+    color: #0a0a0a;
+    }
+
+  .about-text {
+    max-width: 600px;
+    margin: auto;
+    }
+
+  #contact {
+    background: #660ca1;
+    padding: 40px;
+    text-align: left;
+    
+     }
+
+  .socials i {
+    color: #38bdf8;
+    font-size: 2rem;
+    margin: 10px;
+    display: flex;
+    }
+
+  .socials i:hover {
+    color: #0ea5e9;
+     <title>Contact Form</title>
+    display: flex;
+  }
+
+  
+
+
